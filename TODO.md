@@ -1,0 +1,3 @@
+- [x] Create index.html with HTML structure for balance card and spending chart
+- [x] Create styles.css with responsive CSS, colors from style guide, hover animations
+- [x] Create script.js with JavaScript for hover tooltips and bar height calculation

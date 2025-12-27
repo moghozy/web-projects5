@@ -1,0 +1,210 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: hsl(27, 66%, 92%);
+    color: hsl(25, 47%, 15%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 540px;
+    width: 100%;
+}
+
+/* Balance card */
+.balance-card {
+    background: linear-gradient(135deg, hsl(10, 79%, 65%), hsl(10, 79%, 70%));
+    color: white;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.balance-info h2 {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.balance-amount {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.balance-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Spending card */
+.spending-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.spending-card h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 60px;
+    color: hsl(25, 47%, 15%);
+}
+
+/* Chart */
+.chart {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+.bar {
+    width: 35px;
+    background-color: hsl(10, 79%, 65%);
+    border-radius: 5px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.bar.blue {
+    background-color: hsl(186, 34%, 65%);
+}
+
+.bar:hover {
+    background-color: hsl(10, 79%, 75%);
+}
+
+.bar.blue:hover {
+    background-color: hsl(186, 34%, 75%);
+}
+
+.tooltip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: hsl(25, 47%, 15%);
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    margin-bottom: 10px;
+}
+
+.bar:hover .tooltip {
+    opacity: 1;
+}
+
+/* Days */
+.days {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.days span {
+    font-size: 14px;
+    color: hsl(28, 10%, 53%);
+    text-align: center;
+    width: 35px;
+}
+
+/* Horizontal line */
+hr {
+    border: none;
+    height: 1px;
+    background-color: hsl(28, 10%, 53%);
+    margin: 20px 0;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Totals */
+.totals {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.total-month p:first-child {
+    font-size: 14px;
+    color: hsl(28, 10%, 53%);
+    margin-bottom: 5px;
+}
+
+.total-amount {
+    font-size: 32px;
+    font-weight: 700;
+    color: hsl(25, 47%, 15%);
+}
+
+.percentage {
+    text-align: right;
+}
+
+.percentage .percent {
+    font-size: 14px;
+    font-weight: 700;
+    color: hsl(25, 47%, 15%);
+    margin-bottom: 5px;
+}
+
+.percentage p:last-child {
+    font-size: 14px;
+    color: hsl(28, 10%, 53%);
+}
+
+/* Responsive */
+@media (max-width: 375px) {
+    .container {
+        padding: 10px;
+    }
+
+    .balance-card {
+        padding: 20px;
+    }
+
+    .spending-card {
+        padding: 20px;
+    }
+
+    .chart {
+        height: 150px;
+    }
+
+    .bar {
+        width: 25px;
+    }
+
+    .days span {
+        width: 25px;
+        font-size: 12px;
+    }
+}

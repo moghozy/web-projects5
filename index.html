@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expenses Chart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <div class="balance-card">
+            <div class="balance-info">
+                <h2>My balance</h2>
+                <p class="balance-amount">$921.48</p>
+            </div>
+            <img src="logo.svg" alt="Logo" class="balance-logo">
+        </div>
+        <div class="spending-card">
+            <h3>Spending - Last 7 days</h3>
+            <div class="chart">
+                <div class="bar" data-amount="17.45">
+                    <div class="tooltip">$17.45</div>
+                </div>
+                <div class="bar" data-amount="34.91">
+                    <div class="tooltip">$34.91</div>
+                </div>
+                <div class="bar blue" data-amount="52.36">
+                    <div class="tooltip">$52.36</div>
+                </div>
+                <div class="bar" data-amount="31.07">
+                    <div class="tooltip">$31.07</div>
+                </div>
+                <div class="bar" data-amount="23.39">
+                    <div class="tooltip">$23.39</div>
+                </div>
+                <div class="bar" data-amount="43.28">
+                    <div class="tooltip">$43.28</div>
+                </div>
+                <div class="bar" data-amount="25.48">
+                    <div class="tooltip">$25.48</div>
+                </div>
+            </div>
+            <div class="days">
+                <span>mon</span>
+                <span>tue</span>
+                <span>wed</span>
+                <span>thu</span>
+                <span>fri</span>
+                <span>sat</span>
+                <span>sun</span>
+            </div>
+            <hr>
+            <div class="totals">
+                <div class="total-month">
+                    <p>Total this month</p>
+                    <p class="total-amount">$478.33</p>
+                </div>
+                <div class="percentage">
+                    <p class="percent">+2.4%</p>
+                    <p>from last month</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
